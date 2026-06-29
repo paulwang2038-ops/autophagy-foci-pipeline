@@ -1,0 +1,20 @@
+# Trained models (lab IP)
+*.pkl
+
+# Microscopy data
+*.tif
+*.tiff
+
+# Results
+*.csv
+*.png
+results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Notebooks
+.ipynb_checkpoints/

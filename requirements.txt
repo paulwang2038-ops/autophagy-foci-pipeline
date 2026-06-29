@@ -1,0 +1,10 @@
+cellpose>=2.0
+numpy
+pandas
+matplotlib
+scikit-image
+scikit-learn
+scipy
+tifffile
+opencv-python
+imagecodecs
